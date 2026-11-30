@@ -534,35 +534,5 @@
   "n": 120,
   "posted": "2026-09-01",
   "seen": "2026-09-01T12:00:00Z"
- },
- {
-  "co": "Maverick Washington LLC / Riverside Casino",
-  "eff": "2026-11-01",
-  "id": "5c01aba151",
-  "kind": "closure",
-  "loc": "Tukwila",
-  "n": 142,
-  "posted": "2026-08-31",
-  "seen": "2026-08-31T12:00:00Z"
- },
- {
-  "co": "Maverick Washington LLC / Great American Casino",
-  "eff": "2026-11-01",
-  "id": "1dcffd0e3d",
-  "kind": "closure",
-  "loc": "Tukwila",
-  "n": 96,
-  "posted": "2026-08-31",
-  "seen": "2026-08-31T12:00:00Z"
- },
- {
-  "co": "Amazon",
-  "eff": "2026-10-01",
-  "id": "016b98b92d",
-  "kind": "layoff",
-  "loc": "Seattle, Bellevue, Sumner",
-  "n": 121,
-  "posted": "2026-08-31",
-  "seen": "2026-08-31T12:00:00Z"
  }
 ]
