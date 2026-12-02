@@ -1,5 +1,109 @@
 [
  {
+  "brand": "Tzed",
+  "co": "Dechra Veterinary Products, LLC",
+  "date": "2026-12-01",
+  "det": true,
+  "hz": "other",
+  "id": "673d5972f4",
+  "img": [
+   "https://www.fda.gov/files/styles/recall_image_small/public/front_label_tzed_tiletamine_and_zolazepam_for_injection_100mg-ml_net_content_5ml-2.jpg?itok=Q5dLMi_Q"
+  ],
+  "kind": "recall",
+  "lots": {
+   "h": [
+    "Lot Number",
+    "Expiry Date"
+   ],
+   "r": [
+    [
+     "78332",
+     "Mar 2027"
+    ],
+    [
+     "78878",
+     "Apr 2027"
+    ],
+    [
+     "79144",
+     "May 2027"
+    ],
+    [
+     "80612",
+     "Jun 2027"
+    ],
+    [
+     "81743",
+     "Aug 2027"
+    ],
+    [
+     "82311",
+     "Aug 2027"
+    ],
+    [
+     "82816",
+     "Sep 2027"
+    ],
+    [
+     "78892",
+     "Apr 2027"
+    ],
+    [
+     "79388",
+     "May 2027"
+    ],
+    [
+     "83274",
+     "Oct 2027"
+    ],
+    [
+     "84668",
+     "Dec 2027"
+    ],
+    [
+     "83452",
+     "Feb 2028"
+    ],
+    [
+     "88618",
+     "Apr 2028"
+    ],
+    [
+     "89904",
+     "May 2028"
+    ],
+    [
+     "90388",
+     "May 2028"
+    ],
+    [
+     "92794",
+     "Aug 2028"
+    ],
+    [
+     "93113",
+     "Aug 2028"
+    ],
+    [
+     "95157",
+     "Sep 2028"
+    ]
+   ]
+  },
+  "product": "Tiletamine and zolazepam for injection, 100mg/mL, 5 mL vials",
+  "seen": "2026-12-02T07:17:08Z",
+  "sp": [
+   "dog",
+   "cat"
+  ],
+  "sum": "BOSTON, Massachusetts, December 1, 2026: Dechra Veterinary Products, LLC is recalling eighteen lots of Tzed® (tiletamine and zolazepam for injection), 100mg/mL, 5 mL vials for use in dogs and cats at the wholesale, distributor, and veterinary clinic level. This recall is being initiated due to a pot",
+  "tel": "866-933-2472",
+  "title": "Dechra Veterinary Products, LLC Recalls Eighteen Lots of Tzed® (tiletamine and zolazepam [A1.1]for injection), 100 mg/mL, 5 mL Vials For Use in Dogs and Cats Due to Potential Presence of Particulate Matter",
+  "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/dechra-veterinary-products-llc-recalls-eighteen-lots-tzedr-tiletamine-and-zolazepam-a11for-injection",
+  "why": "Due to a Potential Presence of Particulate Matter",
+  "x": "drug"
+ },
+ {
   "brand": "Laub’s Feeding & Cubing",
   "co": "Laub’s Feeding & Cubing",
   "date": "2026-11-27",
