@@ -4727,28 +4727,5 @@
   "posted": "2026-09-04",
   "seen": "2026-09-04T12:00:00Z",
   "tmp": true
- },
- {
-  "co": "Ventana Grill",
-  "eff": "2026-09-18",
-  "id": "24bab03f16",
-  "ind": "Accommodation and Food Services",
-  "kind": "closure",
-  "loc": "Pismo Beach",
-  "n": 82,
-  "posted": "2026-09-03",
-  "seen": "2026-09-03T12:00:00Z",
-  "tmp": true
- },
- {
-  "co": "OVG Hospitality",
-  "eff": "2026-11-15",
-  "id": "60b4ede436",
-  "ind": "Accommodation and Food Services",
-  "kind": "layoff",
-  "loc": "Ventura",
-  "n": 128,
-  "posted": "2026-09-03",
-  "seen": "2026-09-03T12:00:00Z"
  }
 ]
