@@ -1,5 +1,16 @@
 [
  {
+  "co": "SSP America",
+  "eff": "2027-01-31",
+  "id": "9e58266cba",
+  "kind": "layoff",
+  "loc": "Seattle",
+  "n": 70,
+  "posted": "2026-12-02",
+  "seen": "2026-12-04T06:47:06Z",
+  "tmp": true
+ },
+ {
   "co": "Milgard Windows and Doors",
   "eff": "2027-02-12",
   "id": "dc3e5abd32",

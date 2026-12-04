@@ -1,5 +1,203 @@
 [
  {
+  "co": "Roseville Facial Plastic Surgery",
+  "eff": "2027-01-29",
+  "id": "85f367c25f",
+  "ind": "Healthcare and Social Assistance",
+  "kind": "closure",
+  "loc": "Placer",
+  "n": 4,
+  "posted": "2026-12-02",
+  "seen": "2026-12-04T06:47:06Z"
+ },
+ {
+  "co": "National Distbribution Centers, LLC",
+  "eff": "2027-01-30",
+  "id": "3f947aa39d",
+  "ind": "Transportation and Warehousing",
+  "kind": "closure",
+  "loc": "Torrance",
+  "n": 83,
+  "posted": "2026-12-02",
+  "seen": "2026-12-04T06:47:06Z"
+ },
+ {
+  "co": "Menzies Aviation",
+  "eff": "2027-01-31",
+  "id": "1ef12deb7f",
+  "ind": "Transportation and Warehousing",
+  "kind": "layoff",
+  "loc": "Los Angeles",
+  "n": 40,
+  "posted": "2026-12-02",
+  "seen": "2026-12-04T06:47:06Z"
+ },
+ {
+  "co": "Federal Express Corporation",
+  "eff": "2027-02-01",
+  "id": "b4d81280cc",
+  "ind": "Transportation and Warehousing",
+  "kind": "closure",
+  "loc": "San Luis Obispo",
+  "n": 37,
+  "posted": "2026-12-02",
+  "seen": "2026-12-04T06:47:06Z"
+ },
+ {
+  "co": "Federal Express Corporation",
+  "eff": "2027-02-01",
+  "id": "2fd779fe7b",
+  "ind": "Transportation and Warehousing",
+  "kind": "closure",
+  "loc": "Santa Maria",
+  "n": 36,
+  "posted": "2026-12-02",
+  "seen": "2026-12-04T06:47:06Z"
+ },
+ {
+  "co": "Federal Express Corporation",
+  "eff": "2027-02-01",
+  "id": "0e32610544",
+  "ind": "Transportation and Warehousing",
+  "kind": "closure",
+  "loc": "Ventura",
+  "n": 74,
+  "posted": "2026-12-02",
+  "seen": "2026-12-04T06:47:06Z"
+ },
+ {
+  "co": "Eclipse Advantage, LLC",
+  "eff": "2027-01-29",
+  "id": "be1e150555",
+  "ind": "Administrative and Support and Waste Management and Remediation",
+  "kind": "layoff",
+  "loc": "Torrance",
+  "n": 110,
+  "posted": "2026-12-02",
+  "seen": "2026-12-04T06:47:06Z"
+ },
+ {
+  "co": "Chapala Berry Farms, Inc.",
+  "eff": "2027-01-31",
+  "id": "306d4178c6",
+  "ind": "Agriculture Forestry Fishing Hunting",
+  "kind": "closure",
+  "loc": "Watsonville",
+  "n": 228,
+  "posted": "2026-12-02",
+  "seen": "2026-12-04T06:47:06Z"
+ },
+ {
+  "co": "WCP West Coast Glass LLC",
+  "eff": "2027-01-29",
+  "id": "2b8bdda6ed",
+  "ind": "Manufacturing",
+  "kind": "closure",
+  "loc": "Cerritos",
+  "n": 101,
+  "posted": "2026-12-01",
+  "seen": "2026-12-04T06:47:06Z"
+ },
+ {
+  "co": "Sempra Services Corporation",
+  "eff": "2027-01-18",
+  "id": "bde06f5cc4",
+  "ind": "Utilities",
+  "kind": "layoff",
+  "loc": "San Diego",
+  "n": 48,
+  "posted": "2026-12-01",
+  "seen": "2026-12-04T06:47:06Z"
+ },
+ {
+  "co": "Hot 8 Yoga LLC",
+  "eff": "2027-02-01",
+  "id": "7e2cdd310d",
+  "ind": "Educational Services",
+  "kind": "closure",
+  "loc": "Los Angeles",
+  "n": 80,
+  "posted": "2026-12-01",
+  "seen": "2026-12-04T06:47:06Z"
+ },
+ {
+  "co": "Federal Express Corporation - Santa Fe",
+  "eff": "2027-03-01",
+  "id": "57508e5658",
+  "ind": "Transportation and Warehousing",
+  "kind": "closure",
+  "loc": "Santa Fe Springs",
+  "n": 106,
+  "posted": "2026-12-01",
+  "seen": "2026-12-04T06:47:06Z"
+ },
+ {
+  "co": "Federal Express Corporation - Rowland Heights",
+  "eff": "2027-03-01",
+  "id": "2601620932",
+  "ind": "Transportation and Warehousing",
+  "kind": "closure",
+  "loc": "Rowland Heights",
+  "n": 142,
+  "posted": "2026-12-01",
+  "seen": "2026-12-04T06:47:06Z"
+ },
+ {
+  "co": "Federal Express Corporation - Ridgecrest",
+  "eff": "2027-02-01",
+  "id": "6faffe2e9b",
+  "ind": "Transportation and Warehousing",
+  "kind": "closure",
+  "loc": "Ridgecrest",
+  "n": 5,
+  "posted": "2026-12-01",
+  "seen": "2026-12-04T06:47:06Z"
+ },
+ {
+  "co": "Federal Express Corporation - Gardena",
+  "eff": "2027-03-01",
+  "id": "dc126522c1",
+  "ind": "Transportation and Warehousing",
+  "kind": "closure",
+  "loc": "Gardena",
+  "n": 78,
+  "posted": "2026-12-01",
+  "seen": "2026-12-04T06:47:06Z"
+ },
+ {
+  "co": "Federal Express Corporation",
+  "eff": "2027-03-01",
+  "id": "a699c55709",
+  "ind": "Transportation and Warehousing",
+  "kind": "closure",
+  "loc": "Los Angeles",
+  "n": 89,
+  "posted": "2026-12-01",
+  "seen": "2026-12-04T06:47:06Z"
+ },
+ {
+  "co": "Federal Express Corporation",
+  "eff": "2027-03-01",
+  "id": "6f37e90fff",
+  "ind": "Transportation and Warehousing",
+  "kind": "closure",
+  "loc": "Los Angeles",
+  "n": 126,
+  "posted": "2026-12-01",
+  "seen": "2026-12-04T06:47:06Z"
+ },
+ {
+  "co": "Family Tree Service, INc.",
+  "eff": "2027-01-29",
+  "id": "474434842b",
+  "ind": "Administrative and Support and Waste Management and Remediation",
+  "kind": "layoff",
+  "loc": "Mendocino",
+  "n": 96,
+  "posted": "2026-12-01",
+  "seen": "2026-12-04T06:47:06Z"
+ },
+ {
   "co": "Step Up on Second Street, Inc.",
   "eff": "2027-01-31",
   "id": "8fa4eb5db6",
@@ -1007,17 +1205,6 @@
   "ind": "Utilities",
   "kind": "layoff",
   "loc": "Napa",
-  "n": 1,
-  "posted": "2026-11-13",
-  "seen": "2026-11-18T06:47:13Z"
- },
- {
-  "co": "Pacific Gas and Electric Company - Morrison Creek Drive, Sacramento",
-  "eff": "2026-11-02",
-  "id": "a4c5622de0",
-  "ind": "Utilities",
-  "kind": "layoff",
-  "loc": "Sacramento",
   "n": 1,
   "posted": "2026-11-13",
   "seen": "2026-11-18T06:47:13Z"
@@ -4649,83 +4836,5 @@
   "n": 200,
   "posted": "2026-09-09",
   "seen": "2026-09-09T12:00:00Z"
- },
- {
-  "co": "SonTek (Xylem, Inc.)",
-  "eff": "2026-11-06",
-  "id": "d62f94026e",
-  "ind": "Manufacturing",
-  "kind": "closure",
-  "loc": "San Diego",
-  "n": 36,
-  "posted": "2026-09-04",
-  "seen": "2026-09-04T12:00:00Z"
- },
- {
-  "co": "Ruiz Food Products, Inc.",
-  "eff": "2026-11-04",
-  "id": "7e5aaca0f1",
-  "ind": "Manufacturing",
-  "kind": "layoff",
-  "loc": "Dinuba",
-  "n": 176,
-  "posted": "2026-09-04",
-  "seen": "2026-09-04T12:00:00Z"
- },
- {
-  "co": "Homeless Health Care Los Angeles - Maple Ave.",
-  "eff": "2026-11-03",
-  "id": "09b5d18da6",
-  "ind": "Healthcare and Social Assistance",
-  "kind": "layoff",
-  "loc": "Los Angeles",
-  "n": 16,
-  "posted": "2026-09-04",
-  "seen": "2026-09-04T12:00:00Z"
- },
- {
-  "co": "Homeless Health Care Los Angeles - Crocker Street",
-  "eff": "2026-11-03",
-  "id": "c5c4bee691",
-  "ind": "Healthcare and Social Assistance",
-  "kind": "layoff",
-  "loc": "Los Angeles",
-  "n": 117,
-  "posted": "2026-09-04",
-  "seen": "2026-09-04T12:00:00Z"
- },
- {
-  "co": "Homeless Health Care Los Angeles - 2nd Street",
-  "eff": "2026-11-03",
-  "id": "01c4b2df05",
-  "ind": "Healthcare and Social Assistance",
-  "kind": "layoff",
-  "loc": "Los Angeles",
-  "n": 1,
-  "posted": "2026-09-04",
-  "seen": "2026-09-04T12:00:00Z"
- },
- {
-  "co": "Grain Craft, LLC",
-  "eff": "2026-10-30",
-  "id": "c5f937201e",
-  "ind": "Manufacturing",
-  "kind": "closure",
-  "loc": "Rancho Cucamonga",
-  "n": 3,
-  "posted": "2026-09-04",
-  "seen": "2026-09-04T12:00:00Z"
- },
- {
-  "co": "Eggo Company dba Kellanova",
-  "eff": "2026-11-04",
-  "id": "3c6470fa10",
-  "ind": "Manufacturing",
-  "kind": "closure",
-  "loc": "San Jose",
-  "n": 112,
-  "posted": "2026-09-04",
-  "seen": "2026-09-04T12:00:00Z",
-  "tmp": true
  }
 ]
