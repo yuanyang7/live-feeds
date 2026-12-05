@@ -2163,44 +2163,5 @@
   "title": "Blue Ridge Beef Recalls Blue Ridge Beef Kitten Mix Due to Salmonella Contamination",
   "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/blue-ridge-beef-recalls-blue-ridge-beef-kitten-mix-due-salmonella-contamination",
   "why": "Potential to be contaminated with Salmonella"
- },
- {
-  "brand": "Blue Ridge Beef",
-  "co": "Blue Ridge Beef",
-  "date": "2024-12-04",
-  "det": true,
-  "hz": "bacteria",
-  "id": "36ace11df2",
-  "ill": "The problem was discovered when a customer's litter of puppies became ill and reported the issue to VDACS",
-  "img": [
-   "https://www.fda.gov/files/styles/recall_image_small/public/image_1_45.png?itok=u3lbhmER"
-  ],
-  "kind": "recall",
-  "lots": {
-   "h": [
-    "Product",
-    "Size",
-    "UPC",
-    "Lot Numbers"
-   ],
-   "r": [
-    [
-     "Puppy Mix",
-     "2 lb",
-     "854298001696",
-     "08/06/N25 (lot) 08/16/N25 (lot)"
-    ]
-   ]
-  },
-  "product": "Puppy Mix",
-  "seen": "2024-12-04T12:00:00Z",
-  "sp": [
-   "dog"
-  ],
-  "sum": "Blue Ridge Beef is recalling 9,600 lbs of their 2 lb log Puppy Mix Lot #08/06/N25 & 08/16/N25 UPC 854298001696 due to a contamination of Salmonella. (Lot numbers are stamped in the clips on the end of the chubs/bags)",
-  "tel": "704-873-2072",
-  "title": "Blue Ridge Beef Issues Voluntary Recall Blue Ridge Beef Puppy Mix Due to Salmonella Contamination",
-  "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/blue-ridge-beef-issues-voluntary-recall-blue-ridge-beef-puppy-mix-due-salmonella-contamination",
-  "why": "Potential Foodborne Illness - Salmonella"
  }
 ]
