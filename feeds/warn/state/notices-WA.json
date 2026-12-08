@@ -1,5 +1,25 @@
 [
  {
+  "co": "Kontoor Brands_Helly Hansen (U.S.) Inc",
+  "eff": "2027-03-01",
+  "id": "e27f690243",
+  "kind": "closure",
+  "loc": "Sumner",
+  "n": 61,
+  "posted": "2026-12-07",
+  "seen": "2026-12-08T06:47:05Z"
+ },
+ {
+  "co": "Catalight Foundation",
+  "eff": "2026-12-04",
+  "id": "0fd1949b73",
+  "kind": "layoff",
+  "loc": "Teleworking in State",
+  "n": 3,
+  "posted": "2026-12-06",
+  "seen": "2026-12-08T06:47:05Z"
+ },
+ {
   "co": "SSP America",
   "eff": "2027-01-31",
   "id": "9e58266cba",
@@ -503,15 +523,5 @@
   "n": 259,
   "posted": "2026-09-09",
   "seen": "2026-09-09T12:00:00Z"
- },
- {
-  "co": "MultiCare Health System",
-  "eff": "2026-10-27",
-  "id": "62741128b9",
-  "kind": "layoff",
-  "loc": "Statewide",
-  "n": 138,
-  "posted": "2026-09-08",
-  "seen": "2026-09-08T12:00:00Z"
  }
 ]

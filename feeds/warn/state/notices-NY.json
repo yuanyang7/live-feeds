@@ -639,26 +639,5 @@
   "posted": "2026-09-14",
   "seen": "2026-09-14T12:00:00Z",
   "why": "Funding Loss"
- },
- {
-  "co": "Masonite Corporation d/b/a Owens Corning Doors",
-  "eff": "2026-11-23",
-  "id": "209398f764",
-  "kind": "closure",
-  "loc": "Broome",
-  "n": 46,
-  "posted": "2026-09-08",
-  "seen": "2026-09-08T12:00:00Z"
- },
- {
-  "co": "Hudson Valley Fish Farm, Inc.",
-  "eff": "2026-10-28",
-  "id": "5c8e69d26c",
-  "kind": "closure",
-  "loc": "Columbia",
-  "n": 47,
-  "posted": "2026-09-08",
-  "seen": "2026-09-08T12:00:00Z",
-  "why": "Economic"
  }
 ]
