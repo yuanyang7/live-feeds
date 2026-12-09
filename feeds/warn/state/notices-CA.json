@@ -1,5 +1,159 @@
 [
  {
+  "co": "HV Randall Foods, LLC",
+  "eff": "2026-12-02",
+  "id": "55c2974575",
+  "ind": "Manufacturing",
+  "kind": "closure",
+  "loc": "Vernon",
+  "n": 166,
+  "posted": "2026-12-07",
+  "seen": "2026-12-09T06:47:09Z"
+ },
+ {
+  "co": "Wisk Aero LLC",
+  "eff": "2027-02-02",
+  "id": "bbac2c918a",
+  "ind": "Manufacturing",
+  "kind": "layoff",
+  "loc": "Mountain View",
+  "n": 477,
+  "posted": "2026-12-04",
+  "seen": "2026-12-09T06:47:09Z"
+ },
+ {
+  "co": "HV Randall Foods, LLC",
+  "eff": "2026-12-02",
+  "id": "3bdefb0d3c",
+  "ind": "Manufacturing",
+  "kind": "closure",
+  "loc": "Vernon",
+  "n": 151,
+  "posted": "2026-12-04",
+  "seen": "2026-12-09T06:47:09Z"
+ },
+ {
+  "co": "Archer Aviation Inc. (Remote)",
+  "eff": "2027-02-02",
+  "id": "fffefbbec3",
+  "ind": "Manufacturing",
+  "kind": "layoff",
+  "loc": "(Remote) San Jose",
+  "n": 41,
+  "posted": "2026-12-04",
+  "seen": "2026-12-09T06:47:09Z"
+ },
+ {
+  "co": "Archer Aviation Inc. (77 Rio Robles Rd.)",
+  "eff": "2027-02-02",
+  "id": "62c25ef4d9",
+  "ind": "Manufacturing",
+  "kind": "layoff",
+  "loc": "San Jose",
+  "n": 8,
+  "posted": "2026-12-04",
+  "seen": "2026-12-09T06:47:09Z"
+ },
+ {
+  "co": "Archer Aviation Inc. (210 W. Tasman Drive)",
+  "eff": "2027-02-02",
+  "id": "a3e1c78f3a",
+  "ind": "Manufacturing",
+  "kind": "layoff",
+  "loc": "San Jose",
+  "n": 13,
+  "posted": "2026-12-04",
+  "seen": "2026-12-09T06:47:09Z"
+ },
+ {
+  "co": "Archer Aviation Inc. (190 W. Tasman Drive)",
+  "eff": "2027-02-02",
+  "id": "90f4826017",
+  "ind": "Manufacturing",
+  "kind": "layoff",
+  "loc": "San Jose",
+  "n": 60,
+  "posted": "2026-12-04",
+  "seen": "2026-12-09T06:47:09Z"
+ },
+ {
+  "co": "Archer Aviation Inc. (10 Tasman Drive)",
+  "eff": "2027-02-02",
+  "id": "ef82faf5be",
+  "ind": "Manufacturing",
+  "kind": "layoff",
+  "loc": "San Jose",
+  "n": 4,
+  "posted": "2026-12-04",
+  "seen": "2026-12-09T06:47:09Z"
+ },
+ {
+  "co": "Warner Music Inc.",
+  "eff": "2027-02-01",
+  "id": "242830ddd0",
+  "ind": "Information",
+  "kind": "layoff",
+  "loc": "Los Angeles",
+  "n": 15,
+  "posted": "2026-12-03",
+  "seen": "2026-12-09T06:47:09Z"
+ },
+ {
+  "co": "Securitas",
+  "eff": "2027-03-31",
+  "id": "71825c91e6",
+  "ind": "Administrative and Support and Waste Management and Remediation",
+  "kind": "layoff",
+  "loc": "Thousand Oaks",
+  "n": 55,
+  "posted": "2026-12-03",
+  "seen": "2026-12-09T06:47:09Z"
+ },
+ {
+  "co": "Newark Group, Inc. (Greif)",
+  "eff": "2027-02-04",
+  "id": "c874a8d932",
+  "ind": "Manufacturing",
+  "kind": "closure",
+  "loc": "Stockton",
+  "n": 15,
+  "posted": "2026-12-03",
+  "seen": "2026-12-09T06:47:09Z"
+ },
+ {
+  "co": "FlatironDragados",
+  "eff": "2027-02-04",
+  "id": "f8740bffb3",
+  "ind": "Construction",
+  "kind": "layoff",
+  "loc": "Selma",
+  "n": 46,
+  "posted": "2026-12-03",
+  "seen": "2026-12-09T06:47:09Z"
+ },
+ {
+  "co": "Broadcom Inc.",
+  "eff": "2027-02-12",
+  "id": "57d5c80604",
+  "ind": "Manufacturing",
+  "kind": "layoff",
+  "loc": "Palo Alto",
+  "n": 122,
+  "posted": "2026-12-03",
+  "seen": "2026-12-09T06:47:09Z"
+ },
+ {
+  "co": "National Distribution Centers, LLC",
+  "eff": "2027-01-30",
+  "id": "6761109ea7",
+  "ind": "Transportation and Warehousing",
+  "kind": "closure",
+  "loc": "Torrance",
+  "n": 83,
+  "posted": "2026-12-02",
+  "seen": "2026-12-09T06:47:09Z"
+ },
+ {
   "co": "Roseville Facial Plastic Surgery",
   "eff": "2027-01-29",
   "id": "85f367c25f",
@@ -7,17 +161,6 @@
   "kind": "closure",
   "loc": "Placer",
   "n": 4,
-  "posted": "2026-12-02",
-  "seen": "2026-12-04T06:47:06Z"
- },
- {
-  "co": "National Distbribution Centers, LLC",
-  "eff": "2027-01-30",
-  "id": "3f947aa39d",
-  "ind": "Transportation and Warehousing",
-  "kind": "closure",
-  "loc": "Torrance",
-  "n": 83,
   "posted": "2026-12-02",
   "seen": "2026-12-04T06:47:06Z"
  },
@@ -4671,170 +4814,5 @@
   "n": 35,
   "posted": "2026-09-11",
   "seen": "2026-09-11T12:00:00Z"
- },
- {
-  "co": "University of Southern California (941 Bloom Walk)",
-  "eff": "2026-11-04",
-  "id": "52b8596ec5",
-  "ind": "Educational Services",
-  "kind": "layoff",
-  "loc": "Los Angeles",
-  "n": 4,
-  "posted": "2026-09-09",
-  "seen": "2026-09-09T12:00:00Z"
- },
- {
-  "co": "University of Southern California (854 Downey Way)",
-  "eff": "2026-11-04",
-  "id": "ab473cf9b6",
-  "ind": "Educational Services",
-  "kind": "layoff",
-  "loc": "Los Angeles",
-  "n": 1,
-  "posted": "2026-09-09",
-  "seen": "2026-09-09T12:00:00Z"
- },
- {
-  "co": "University of Southern California (746 W Adams Blvd.)",
-  "eff": "2026-11-04",
-  "id": "7cf6f2a813",
-  "ind": "Educational Services",
-  "kind": "layoff",
-  "loc": "Los Angeles",
-  "n": 1,
-  "posted": "2026-09-09",
-  "seen": "2026-09-09T12:00:00Z"
- },
- {
-  "co": "University of Southern California (4676 Admiralty Way)",
-  "eff": "2026-11-04",
-  "id": "c2c2884919",
-  "ind": "Educational Services",
-  "kind": "layoff",
-  "loc": "Marina Del Rey",
-  "n": 15,
-  "posted": "2026-09-09",
-  "seen": "2026-09-09T12:00:00Z"
- },
- {
-  "co": "University of Southern California (3740 McClintock Ave)",
-  "eff": "2026-11-04",
-  "id": "53c7bb3146",
-  "ind": "Educational Services",
-  "kind": "layoff",
-  "loc": "Los Angeles",
-  "n": 2,
-  "posted": "2026-09-09",
-  "seen": "2026-09-09T12:00:00Z"
- },
- {
-  "co": "University of Southern California (3649 McClintock Ave.)",
-  "eff": "2026-11-04",
-  "id": "015b315d0c",
-  "ind": "Educational Services",
-  "kind": "layoff",
-  "loc": "Los Angeles",
-  "n": 21,
-  "posted": "2026-09-09",
-  "seen": "2026-09-09T12:00:00Z"
- },
- {
-  "co": "University of Southern California (12015 E Waterfront Dr.)",
-  "eff": "2026-11-04",
-  "id": "1cb9601718",
-  "ind": "Educational Services",
-  "kind": "layoff",
-  "loc": "Playa Vista",
-  "n": 8,
-  "posted": "2026-09-09",
-  "seen": "2026-09-09T12:00:00Z"
- },
- {
-  "co": "University of Southern California (1150 S. Olive Street)",
-  "eff": "2026-11-04",
-  "id": "7faa82c512",
-  "ind": "Educational Services",
-  "kind": "layoff",
-  "loc": "Los Angeles",
-  "n": 5,
-  "posted": "2026-09-09",
-  "seen": "2026-09-09T12:00:00Z"
- },
- {
-  "co": "University of Southern California (1149 S. Hill Street)",
-  "eff": "2026-11-04",
-  "id": "530fd2615d",
-  "ind": "Educational Services",
-  "kind": "layoff",
-  "loc": "Los Angeles",
-  "n": 1,
-  "posted": "2026-09-09",
-  "seen": "2026-09-09T12:00:00Z"
- },
- {
-  "co": "University of Southern California (1042 Downey Way)",
-  "eff": "2026-11-04",
-  "id": "c0f33b578c",
-  "ind": "Educational Services",
-  "kind": "layoff",
-  "loc": "Los Angeles",
-  "n": 7,
-  "posted": "2026-09-09",
-  "seen": "2026-09-09T12:00:00Z"
- },
- {
-  "co": "Trailer Park, Inc.",
-  "eff": "2026-07-07",
-  "id": "3d5d1b4259",
-  "ind": "Professional Scientific and Technical Services",
-  "kind": "layoff",
-  "loc": "Los Angeles",
-  "n": 119,
-  "posted": "2026-09-09",
-  "seen": "2026-09-09T12:00:00Z"
- },
- {
-  "co": "Shell Catalyst & Technologies",
-  "eff": "2026-11-30",
-  "id": "84e6d7e9c0",
-  "ind": "Manufacturing",
-  "kind": "closure",
-  "loc": "Martinez",
-  "n": 64,
-  "posted": "2026-09-09",
-  "seen": "2026-09-09T12:00:00Z"
- },
- {
-  "co": "Sapporo U.S.A. (2865 Executive Place)",
-  "eff": "2026-11-13",
-  "id": "2e5d14ba7f",
-  "ind": "Manufacturing",
-  "kind": "closure",
-  "loc": "Escondido",
-  "n": 6,
-  "posted": "2026-09-09",
-  "seen": "2026-09-09T12:00:00Z"
- },
- {
-  "co": "Sapporo U.S.A. (2005 Harmony Grove Rd)",
-  "eff": "2026-11-13",
-  "id": "2fd6db5c60",
-  "ind": "Manufacturing",
-  "kind": "closure",
-  "loc": "Escondido",
-  "n": 6,
-  "posted": "2026-09-09",
-  "seen": "2026-09-09T12:00:00Z"
- },
- {
-  "co": "Sapporo U.S.A. (1999 Citracado Parkway)",
-  "eff": "2026-11-13",
-  "id": "6c3d5a51c1",
-  "ind": "Manufacturing",
-  "kind": "closure",
-  "loc": "Escondido",
-  "n": 200,
-  "posted": "2026-09-09",
-  "seen": "2026-09-09T12:00:00Z"
  }
 ]

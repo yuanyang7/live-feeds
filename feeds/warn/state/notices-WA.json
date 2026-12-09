@@ -1,5 +1,25 @@
 [
  {
+  "co": "Silgan Unicep Packaging LLC",
+  "eff": "2027-02-06",
+  "id": "9d6d1a4bed",
+  "kind": "closure",
+  "loc": "Spokane",
+  "n": 90,
+  "posted": "2026-12-08",
+  "seen": "2026-12-09T06:47:09Z"
+ },
+ {
+  "co": "Blue Star Growers, Inc.",
+  "eff": "2027-02-02",
+  "id": "f7f6620be6",
+  "kind": "layoff",
+  "loc": "Cashmere",
+  "n": 148,
+  "posted": "2026-12-07",
+  "seen": "2026-12-09T06:47:09Z"
+ },
+ {
   "co": "Kontoor Brands_Helly Hansen (U.S.) Inc",
   "eff": "2027-03-01",
   "id": "e27f690243",
@@ -513,15 +533,5 @@
   "posted": "2026-09-10",
   "seen": "2026-09-10T12:00:00Z",
   "tmp": true
- },
- {
-  "co": "Cascade View Fruit & Cold Storage, LLC",
-  "eff": "2026-11-15",
-  "id": "45c3a40090",
-  "kind": "layoff",
-  "loc": "Selah",
-  "n": 259,
-  "posted": "2026-09-09",
-  "seen": "2026-09-09T12:00:00Z"
  }
 ]
