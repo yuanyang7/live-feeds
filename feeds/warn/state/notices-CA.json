@@ -1,14 +1,190 @@
 [
  {
-  "co": "National Distbribution Centers, LLC",
+  "co": "Sapporo U.S.A.",
+  "eff": "2027-02-08",
+  "id": "bb8e8758be",
+  "ind": "Wholesale Trade",
+  "kind": "closure",
+  "loc": "Escondido",
+  "n": 2,
+  "posted": "2026-12-09",
+  "seen": "2026-12-12T06:47:05Z"
+ },
+ {
+  "co": "Enagic USA, Inc.",
+  "eff": "2027-02-02",
+  "id": "7ebd3cc4b4",
+  "ind": "Transportation and Warehousing",
+  "kind": "closure",
+  "loc": "Torrance",
+  "n": 49,
+  "posted": "2026-12-09",
+  "seen": "2026-12-12T06:47:05Z"
+ },
+ {
+  "co": "Vevo, LLC",
+  "eff": "2027-01-08",
+  "id": "d98930ca04",
+  "ind": "Information",
+  "kind": "closure",
+  "loc": "Marina Del Rey",
+  "n": 33,
+  "posted": "2026-12-08",
+  "seen": "2026-12-12T06:47:05Z"
+ },
+ {
+  "co": "HV Randall Foods, LLC",
+  "eff": "2026-12-02",
+  "id": "55c2974575",
+  "ind": "Manufacturing",
+  "kind": "closure",
+  "loc": "Vernon",
+  "n": 166,
+  "posted": "2026-12-07",
+  "seen": "2026-12-12T06:47:05Z"
+ },
+ {
+  "co": "Wisk Aero LLC",
+  "eff": "2027-02-02",
+  "id": "bbac2c918a",
+  "ind": "Manufacturing",
+  "kind": "layoff",
+  "loc": "Mountain View",
+  "n": 477,
+  "posted": "2026-12-04",
+  "seen": "2026-12-12T06:47:05Z"
+ },
+ {
+  "co": "HV Randall Foods, LLC",
+  "eff": "2026-12-02",
+  "id": "3bdefb0d3c",
+  "ind": "Manufacturing",
+  "kind": "closure",
+  "loc": "Vernon",
+  "n": 151,
+  "posted": "2026-12-04",
+  "seen": "2026-12-12T06:47:05Z"
+ },
+ {
+  "co": "Archer Aviation Inc. (Remote)",
+  "eff": "2027-02-02",
+  "id": "fffefbbec3",
+  "ind": "Manufacturing",
+  "kind": "layoff",
+  "loc": "(Remote) San Jose",
+  "n": 41,
+  "posted": "2026-12-04",
+  "seen": "2026-12-12T06:47:05Z"
+ },
+ {
+  "co": "Archer Aviation Inc. (77 Rio Robles Rd.)",
+  "eff": "2027-02-02",
+  "id": "62c25ef4d9",
+  "ind": "Manufacturing",
+  "kind": "layoff",
+  "loc": "San Jose",
+  "n": 8,
+  "posted": "2026-12-04",
+  "seen": "2026-12-12T06:47:05Z"
+ },
+ {
+  "co": "Archer Aviation Inc. (210 W. Tasman Drive)",
+  "eff": "2027-02-02",
+  "id": "a3e1c78f3a",
+  "ind": "Manufacturing",
+  "kind": "layoff",
+  "loc": "San Jose",
+  "n": 13,
+  "posted": "2026-12-04",
+  "seen": "2026-12-12T06:47:05Z"
+ },
+ {
+  "co": "Archer Aviation Inc. (190 W. Tasman Drive)",
+  "eff": "2027-02-02",
+  "id": "90f4826017",
+  "ind": "Manufacturing",
+  "kind": "layoff",
+  "loc": "San Jose",
+  "n": 60,
+  "posted": "2026-12-04",
+  "seen": "2026-12-12T06:47:05Z"
+ },
+ {
+  "co": "Archer Aviation Inc. (10 Tasman Drive)",
+  "eff": "2027-02-02",
+  "id": "ef82faf5be",
+  "ind": "Manufacturing",
+  "kind": "layoff",
+  "loc": "San Jose",
+  "n": 4,
+  "posted": "2026-12-04",
+  "seen": "2026-12-12T06:47:05Z"
+ },
+ {
+  "co": "Warner Music Inc.",
+  "eff": "2027-02-01",
+  "id": "242830ddd0",
+  "ind": "Information",
+  "kind": "layoff",
+  "loc": "Los Angeles",
+  "n": 15,
+  "posted": "2026-12-03",
+  "seen": "2026-12-12T06:47:05Z"
+ },
+ {
+  "co": "Securitas",
+  "eff": "2027-03-31",
+  "id": "71825c91e6",
+  "ind": "Administrative and Support and Waste Management and Remediation",
+  "kind": "layoff",
+  "loc": "Thousand Oaks",
+  "n": 55,
+  "posted": "2026-12-03",
+  "seen": "2026-12-12T06:47:05Z"
+ },
+ {
+  "co": "Newark Group, Inc. (Greif)",
+  "eff": "2027-02-04",
+  "id": "c874a8d932",
+  "ind": "Manufacturing",
+  "kind": "closure",
+  "loc": "Stockton",
+  "n": 15,
+  "posted": "2026-12-03",
+  "seen": "2026-12-12T06:47:05Z"
+ },
+ {
+  "co": "FlatironDragados",
+  "eff": "2027-02-04",
+  "id": "f8740bffb3",
+  "ind": "Construction",
+  "kind": "layoff",
+  "loc": "Selma",
+  "n": 46,
+  "posted": "2026-12-03",
+  "seen": "2026-12-12T06:47:05Z"
+ },
+ {
+  "co": "Broadcom Inc.",
+  "eff": "2027-02-12",
+  "id": "57d5c80604",
+  "ind": "Manufacturing",
+  "kind": "layoff",
+  "loc": "Palo Alto",
+  "n": 122,
+  "posted": "2026-12-03",
+  "seen": "2026-12-12T06:47:05Z"
+ },
+ {
+  "co": "National Distribution Centers, LLC",
   "eff": "2027-01-30",
-  "id": "3f947aa39d",
+  "id": "6761109ea7",
   "ind": "Transportation and Warehousing",
   "kind": "closure",
   "loc": "Torrance",
   "n": 83,
   "posted": "2026-12-02",
-  "seen": "2026-12-11T06:47:03Z"
+  "seen": "2026-12-12T06:47:05Z"
  },
  {
   "co": "Roseville Facial Plastic Surgery",
