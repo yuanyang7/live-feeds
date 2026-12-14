@@ -4803,38 +4803,5 @@
   "n": 7,
   "posted": "2026-09-15",
   "seen": "2026-09-15T12:00:00Z"
- },
- {
-  "co": "Uber technologies, Inc. - 190 Mathilda Place",
-  "eff": "2026-11-02",
-  "id": "c15bf16d4f",
-  "ind": "Administrative and Support and Waste Management and Remediation",
-  "kind": "layoff",
-  "loc": "Sunnyvale",
-  "n": 43,
-  "posted": "2026-09-14",
-  "seen": "2026-09-14T12:00:00Z"
- },
- {
-  "co": "Uber Technologies, Inc. - 200 Mathilda Place",
-  "eff": "2026-11-02",
-  "id": "824eece76a",
-  "ind": "Administrative and Support and Waste Management and Remediation",
-  "kind": "layoff",
-  "loc": "Sunnyvale",
-  "n": 94,
-  "posted": "2026-09-14",
-  "seen": "2026-09-14T12:00:00Z"
- },
- {
-  "co": "LeeMah Electronics",
-  "eff": "2026-12-21",
-  "id": "fa48790d77",
-  "ind": "Manufacturing",
-  "kind": "closure",
-  "loc": "Brisbane",
-  "n": 62,
-  "posted": "2026-09-14",
-  "seen": "2026-09-14T12:00:00Z"
  }
 ]
