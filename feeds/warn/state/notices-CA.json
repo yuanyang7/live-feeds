@@ -1,9 +1,86 @@
 [
  {
+  "co": "Avidity Biosciences, Inc.",
+  "eff": "2027-01-29",
+  "id": "81e709c992",
+  "ind": "Professional Scientific and Technical Services",
+  "kind": "layoff",
+  "loc": "San Diego",
+  "n": 1,
+  "posted": "2026-12-14",
+  "seen": "2026-12-16T06:47:06Z"
+ },
+ {
+  "co": "Gap Inc.",
+  "eff": "2027-01-12",
+  "id": "4ce02fa371",
+  "ind": "Retail Trade",
+  "kind": "layoff",
+  "loc": "Two Folsom St. San Francisco",
+  "n": 124,
+  "posted": "2026-12-11",
+  "seen": "2026-12-16T06:47:06Z"
+ },
+ {
+  "co": "Alcon Research, Inc.",
+  "eff": "2027-02-05",
+  "id": "91076f6b35",
+  "ind": "Manufacturing",
+  "kind": "layoff",
+  "loc": "Irvine",
+  "n": 76,
+  "posted": "2026-12-11",
+  "seen": "2026-12-16T06:47:06Z"
+ },
+ {
+  "co": "UPS",
+  "eff": "2027-01-29",
+  "id": "379082ecb6",
+  "ind": "Transportation and Warehousing",
+  "kind": "layoff",
+  "loc": "West Sacramento",
+  "n": 94,
+  "posted": "2026-12-10",
+  "seen": "2026-12-16T06:47:06Z"
+ },
+ {
+  "co": "Capricor, Inc. - SD4",
+  "eff": "2027-02-08",
+  "id": "fdf2ce8743",
+  "ind": "Professional Scientific and Technical Services",
+  "kind": "layoff",
+  "loc": "San Diego",
+  "n": 34,
+  "posted": "2026-12-10",
+  "seen": "2026-12-16T06:47:06Z"
+ },
+ {
+  "co": "Capricor, Inc. - SD1",
+  "eff": "2027-02-08",
+  "id": "bfb40f41ea",
+  "ind": "Professional Scientific and Technical Services",
+  "kind": "layoff",
+  "loc": "San Diego",
+  "n": 88,
+  "posted": "2026-12-10",
+  "seen": "2026-12-16T06:47:06Z"
+ },
+ {
+  "co": "Alumis Inc",
+  "eff": "2027-02-08",
+  "id": "7b7dee1755",
+  "ind": "Professional Scientific and Technical Services",
+  "kind": "layoff",
+  "loc": "South San Francisco",
+  "n": 79,
+  "posted": "2026-12-10",
+  "seen": "2026-12-16T06:47:06Z"
+ },
+ {
   "co": "Sapporo U.S.A.",
   "eff": "2027-02-08",
   "id": "bb8e8758be",
-  "ind": "Wholesale Trade",
+  "ind": "Manufacturing",
   "kind": "closure",
   "loc": "Escondido",
   "n": 2,
@@ -14,7 +91,7 @@
   "co": "Enagic USA, Inc.",
   "eff": "2027-02-02",
   "id": "7ebd3cc4b4",
-  "ind": "Transportation and Warehousing",
+  "ind": "Retail Trade",
   "kind": "closure",
   "loc": "Torrance",
   "n": 49,
@@ -25,12 +102,45 @@
   "co": "Vevo, LLC",
   "eff": "2027-01-08",
   "id": "d98930ca04",
-  "ind": "Information",
+  "ind": "Transportation and Warehousing",
   "kind": "closure",
   "loc": "Marina Del Rey",
   "n": 33,
   "posted": "2026-12-08",
   "seen": "2026-12-12T06:47:05Z"
+ },
+ {
+  "co": "Sempra Services Corporation",
+  "eff": "2027-01-18",
+  "id": "3581a87406",
+  "ind": "Utilities",
+  "kind": "layoff",
+  "loc": "San Diego",
+  "n": 99,
+  "posted": "2026-12-07",
+  "seen": "2026-12-16T06:47:06Z"
+ },
+ {
+  "co": "Jobbers Meat Packing Co., (Randall Foods) LLC",
+  "eff": "2026-12-02",
+  "id": "3185fa18ba",
+  "ind": "Manufacturing",
+  "kind": "closure",
+  "loc": "Los Angeles",
+  "n": 135,
+  "posted": "2026-12-07",
+  "seen": "2026-12-16T06:47:06Z"
+ },
+ {
+  "co": "HV Randall Foods, LLC",
+  "eff": "2026-12-02",
+  "id": "f8c57e447d",
+  "ind": "Manufacturing",
+  "kind": "closure",
+  "loc": "Los Angeles",
+  "n": 22,
+  "posted": "2026-12-07",
+  "seen": "2026-12-16T06:47:06Z"
  },
  {
   "co": "HV Randall Foods, LLC",
@@ -50,7 +160,7 @@
   "ind": "Manufacturing",
   "kind": "layoff",
   "loc": "Mountain View",
-  "n": 477,
+  "n": 306,
   "posted": "2026-12-04",
   "seen": "2026-12-12T06:47:05Z"
  },
@@ -823,6 +933,17 @@
   "n": 404,
   "posted": "2026-11-17",
   "seen": "2026-11-20T06:47:08Z"
+ },
+ {
+  "co": "WSA Entertainment, LLC dbaParq Nightclub and Restaurants",
+  "eff": "2027-01-07",
+  "id": "6e9fb60aec",
+  "ind": "Accommodation and Food Services",
+  "kind": "closure",
+  "loc": "San Diego",
+  "n": 78,
+  "posted": "2026-11-16",
+  "seen": "2026-12-16T06:47:06Z"
  },
  {
   "co": "Sierra Monrovia Sub, LLC",
@@ -3296,7 +3417,7 @@
   "eff": "2027-01-04",
   "id": "3b7815a402",
   "ind": "Manufacturing",
-  "kind": "",
+  "kind": "layoff",
   "loc": "Oxnard",
   "n": 74,
   "posted": "2026-10-08",
@@ -4693,27 +4814,5 @@
   "n": 200,
   "posted": "2026-09-17",
   "seen": "2026-09-17T12:00:00Z"
- },
- {
-  "co": "Pathways Community Services dba Clarvida",
-  "eff": "2026-11-01",
-  "id": "ce99ec81de",
-  "ind": "Healthcare and Social Assistance",
-  "kind": "closure",
-  "loc": "Anaheim",
-  "n": 35,
-  "posted": "2026-09-16",
-  "seen": "2026-09-16T12:00:00Z"
- },
- {
-  "co": "Pathways Community Services dba Clarvida",
-  "eff": "2026-11-01",
-  "id": "699121e315",
-  "ind": "Healthcare and Social Assistance",
-  "kind": "closure",
-  "loc": "Santa Ana",
-  "n": 32,
-  "posted": "2026-09-16",
-  "seen": "2026-09-16T12:00:00Z"
  }
 ]

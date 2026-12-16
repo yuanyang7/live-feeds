@@ -404,17 +404,6 @@
   "why": "Expiration of Lease"
  },
  {
-  "co": "Mezz57th, LLC",
-  "eff": "2026-12-23",
-  "id": "fb861686ae",
-  "kind": "closure",
-  "loc": "M New York",
-  "n": 71,
-  "posted": "2026-10-22",
-  "seen": "2026-10-24T06:47:04Z",
-  "why": "Economic"
- },
- {
   "co": "Altera Digital Health, Inc.",
   "eff": "2026-12-31",
   "id": "c972ea9ad8",
