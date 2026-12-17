@@ -1,5 +1,16 @@
 [
  {
+  "co": "San Vincente de Paul Skilled Nursing and Rehabilitation Center",
+  "eff": "2027-03-05",
+  "id": "cef5758080",
+  "kind": "closure",
+  "loc": "Bronx",
+  "n": 64,
+  "posted": "2026-12-16",
+  "seen": "2026-12-17T06:47:10Z",
+  "why": "Economic"
+ },
+ {
   "co": "Weil, Gotshal & Manges, LLP",
   "eff": "2027-02-04",
   "id": "2fd4d7d868",
