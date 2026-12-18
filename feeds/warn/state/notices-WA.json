@@ -402,35 +402,5 @@
   "n": 120,
   "posted": "2026-09-21",
   "seen": "2026-09-21T12:00:00Z"
- },
- {
-  "co": "Providence Health & Services",
-  "eff": "2026-11-18",
-  "id": "b272c02096",
-  "kind": "layoff",
-  "loc": "Olympia",
-  "n": 3,
-  "posted": "2026-09-18",
-  "seen": "2026-09-18T12:00:00Z"
- },
- {
-  "co": "King Fuji Ranch, Inc.",
-  "eff": "2026-11-27",
-  "id": "48dc07c77d",
-  "kind": "layoff",
-  "loc": "Mattawa",
-  "n": 286,
-  "posted": "2026-09-18",
-  "seen": "2026-09-18T12:00:00Z"
- },
- {
-  "co": "Comprehensive Life Resources",
-  "eff": "2026-11-21",
-  "id": "1429087b4c",
-  "kind": "layoff",
-  "loc": "Tacoma",
-  "n": 92,
-  "posted": "2026-09-18",
-  "seen": "2026-09-18T12:00:00Z"
  }
 ]
