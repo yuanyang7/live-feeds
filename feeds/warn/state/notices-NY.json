@@ -1,13 +1,23 @@
 [
  {
-  "co": "San Vincente de Paul Skilled Nursing and Rehabilitation Center",
+  "co": "AdoreMe, LLC",
+  "eff": "2027-03-06",
+  "id": "920a102bf0",
+  "kind": "closure",
+  "loc": "New York",
+  "n": 57,
+  "posted": "2026-12-21",
+  "seen": "2026-12-22T06:47:06Z"
+ },
+ {
+  "co": "San Vicente de Paul Skilled Nursing and Rehabilitation Center",
   "eff": "2027-03-05",
-  "id": "cef5758080",
+  "id": "8efaf5be72",
   "kind": "closure",
   "loc": "Bronx",
   "n": 64,
   "posted": "2026-12-16",
-  "seen": "2026-12-17T06:47:10Z",
+  "seen": "2026-12-22T06:47:06Z",
   "why": "Economic"
  },
  {
@@ -596,27 +606,5 @@
   "posted": "2026-09-28",
   "seen": "2026-09-28T12:00:00Z",
   "why": "Contract Loss"
- },
- {
-  "co": "Alray Car Parts Supply & Mfg. Corp.d/b/a Tinker Auto Parts",
-  "eff": "2026-09-30",
-  "id": "77ac06ee64",
-  "kind": "closure",
-  "loc": "Brentwood",
-  "n": 20,
-  "posted": "2026-09-22",
-  "seen": "2026-09-22T12:00:00Z",
-  "why": "Economic"
- },
- {
-  "co": "Alray Car Parts Supply & Mfg. Corp.d/b/a Tinker Auto Parts",
-  "eff": "2026-09-30",
-  "id": "904eea6c2d",
-  "kind": "closure",
-  "loc": "Bohemia",
-  "n": 31,
-  "posted": "2026-09-22",
-  "seen": "2026-09-22T12:00:00Z",
-  "why": "Economic"
  }
 ]

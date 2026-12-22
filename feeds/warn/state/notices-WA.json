@@ -1,5 +1,16 @@
 [
  {
+  "co": "Valley Manufactured Housing",
+  "eff": "2026-12-18",
+  "id": "0050fccf5e",
+  "kind": "layoff",
+  "loc": "Sunnyside",
+  "n": 79,
+  "posted": "2026-12-18",
+  "seen": "2026-12-22T06:47:06Z",
+  "tmp": true
+ },
+ {
   "co": "James King Roofing LLC",
   "eff": "2026-12-18",
   "id": "35e521d949",
@@ -361,25 +372,5 @@
   "n": 3445,
   "posted": "2026-09-25",
   "seen": "2026-09-25T12:00:00Z"
- },
- {
-  "co": "Microsoft",
-  "eff": "2026-11-21",
-  "id": "5ef4c7e413",
-  "kind": "layoff",
-  "loc": "Redmond",
-  "n": 277,
-  "posted": "2026-09-22",
-  "seen": "2026-09-22T12:00:00Z"
- },
- {
-  "co": "Expedia, Inc.",
-  "eff": "2026-11-21",
-  "id": "6e020e810d",
-  "kind": "layoff",
-  "loc": "Seattle",
-  "n": 58,
-  "posted": "2026-09-22",
-  "seen": "2026-09-22T12:00:00Z"
  }
 ]
