@@ -1,5 +1,49 @@
 [
  {
+  "co": "AbbVie Inc. - Teller Avenue",
+  "eff": "2027-02-02",
+  "id": "ff7e2188b8",
+  "ind": "Professional Scientific and Technical Services",
+  "kind": "layoff",
+  "loc": "Irvine",
+  "n": 5,
+  "posted": "2026-12-21",
+  "seen": "2026-12-23T06:47:08Z"
+ },
+ {
+  "co": "AbbVie Inc. - Dupont Drive",
+  "eff": "2027-02-02",
+  "id": "0eaeda2f2d",
+  "ind": "Professional Scientific and Technical Services",
+  "kind": "layoff",
+  "loc": "Irvine",
+  "n": 69,
+  "posted": "2026-12-21",
+  "seen": "2026-12-23T06:47:08Z"
+ },
+ {
+  "co": "Sunrise Brands, LLC",
+  "eff": "2027-02-17",
+  "id": "bee16df6c9",
+  "ind": "Wholesale Trade",
+  "kind": "layoff",
+  "loc": "Los Angeles",
+  "n": 60,
+  "posted": "2026-12-18",
+  "seen": "2026-12-23T06:47:08Z"
+ },
+ {
+  "co": "Genentech, Inc.",
+  "eff": "2027-03-02",
+  "id": "4dbedfcd03",
+  "ind": "Manufacturing",
+  "kind": "closure",
+  "loc": "San Francisco",
+  "n": 15,
+  "posted": "2026-12-18",
+  "seen": "2026-12-23T06:47:08Z"
+ },
+ {
   "co": "University of Southern California",
   "eff": "2027-02-01",
   "id": "fcec9f0cec",
@@ -4198,60 +4242,5 @@
   "n": 73,
   "posted": "2026-09-24",
   "seen": "2026-09-24T12:00:00Z"
- },
- {
-  "co": "Quixote Studio Services - Sylmar South",
-  "eff": "2026-11-14",
-  "id": "798086b786",
-  "ind": "Arts Entertainment and Recreation",
-  "kind": "layoff",
-  "loc": "Sylmar",
-  "n": 3,
-  "posted": "2026-09-23",
-  "seen": "2026-09-23T12:00:00Z"
- },
- {
-  "co": "Quixote Studio Services - Sylmar North",
-  "eff": "2026-11-14",
-  "id": "81ea84ba65",
-  "ind": "Arts Entertainment and Recreation",
-  "kind": "layoff",
-  "loc": "Los Angeles",
-  "n": 1,
-  "posted": "2026-09-23",
-  "seen": "2026-09-23T12:00:00Z"
- },
- {
-  "co": "Quixote Studio Services - North Valley Campus A",
-  "eff": "2026-11-14",
-  "id": "41b5d100e6",
-  "ind": "Arts Entertainment and Recreation",
-  "kind": "layoff",
-  "loc": "Pacoima",
-  "n": 24,
-  "posted": "2026-09-23",
-  "seen": "2026-09-23T12:00:00Z"
- },
- {
-  "co": "Quixote Studio Services - North Valley",
-  "eff": "2026-11-14",
-  "id": "811c2509b6",
-  "ind": "Arts Entertainment and Recreation",
-  "kind": "layoff",
-  "loc": "Pacoima",
-  "n": 29,
-  "posted": "2026-09-23",
-  "seen": "2026-09-23T12:00:00Z"
- },
- {
-  "co": "Capstone Delivery Inc.",
-  "eff": "2026-11-21",
-  "id": "61e7aabedb",
-  "ind": "Transportation and Warehousing",
-  "kind": "closure",
-  "loc": "South Gate",
-  "n": 106,
-  "posted": "2026-09-23",
-  "seen": "2026-09-23T12:00:00Z"
  }
 ]
