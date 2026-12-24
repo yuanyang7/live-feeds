@@ -1,5 +1,28 @@
 [
  {
+  "brand": "RAWR",
+  "co": "Like A Lion LLC dba RAWR",
+  "date": "2026-12-23",
+  "det": true,
+  "hz": "bacteria",
+  "id": "9fff026818",
+  "ill": "No illnesses have been reported to date in connection with this lot.",
+  "img": [
+   "https://www.fda.gov/files/styles/recall_image_small/public/rawr_chickeneats_front.png?itok=3q4YaY1x",
+   "https://www.fda.gov/files/styles/recall_image_small/public/rawr_chickeneats_back.png?itok=B2J-17j9"
+  ],
+  "kind": "recall",
+  "product": "Chicken Eats frozen raw cat food",
+  "seen": "2026-12-24T07:17:06Z",
+  "sp": [
+   "cat"
+  ],
+  "sum": "Like A Lion LLC DBA RAWR of Grass Valley, California, is voluntarily recalling one lot of its Chicken Eats frozen raw cat food because it has the potential to be contaminated with Salmonella, based on a test result from the U.S. Food and Drug Administration (FDA).",
+  "title": "RAWR Recalls One Lot of Chicken Eats Frozen Raw Cat Food Because of Possible Salmonella Health Risk",
+  "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/rawr-recalls-one-lot-chicken-eats-frozen-raw-cat-food-because-possible-salmonella-health-risk",
+  "why": "Salmonella contamination"
+ },
+ {
   "brand": "Tzed",
   "co": "Dechra Veterinary Products, LLC",
   "date": "2026-12-01",
