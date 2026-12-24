@@ -1,5 +1,16 @@
 [
  {
+  "co": "FAC Management Group LLC",
+  "eff": "2027-02-28",
+  "id": "3fa1e6ac61",
+  "kind": "closure",
+  "loc": "Bronx",
+  "n": 35,
+  "posted": "2026-12-23",
+  "seen": "2026-12-24T06:47:09Z",
+  "why": "Economic"
+ },
+ {
   "co": "Mezz57th, LLC",
   "eff": "2026-12-23",
   "id": "fe36fdaeb8",
