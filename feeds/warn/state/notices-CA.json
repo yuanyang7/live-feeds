@@ -4127,39 +4127,5 @@
   "n": 117,
   "posted": "2026-09-28",
   "seen": "2026-09-28T12:00:00Z"
- },
- {
-  "co": "Dreyer's Grand Ice Cream",
-  "eff": "2026-11-19",
-  "id": "2fe82a7c6e",
-  "ind": "Manufacturing",
-  "kind": "closure",
-  "loc": "Bakersfield",
-  "n": 221,
-  "posted": "2026-09-25",
-  "seen": "2026-09-25T12:00:00Z",
-  "tmp": true
- },
- {
-  "co": "City National Bank - Grand Ave.",
-  "eff": "2026-11-23",
-  "id": "8f5450692e",
-  "ind": "Finance and Insurance",
-  "kind": "layoff",
-  "loc": "Los Angeles",
-  "n": 15,
-  "posted": "2026-09-25",
-  "seen": "2026-09-25T12:00:00Z"
- },
- {
-  "co": "City National Bank - Flower Street",
-  "eff": "2026-11-23",
-  "id": "3ee52e8688",
-  "ind": "Finance and Insurance",
-  "kind": "layoff",
-  "loc": "Los Angeles",
-  "n": 4,
-  "posted": "2026-09-25",
-  "seen": "2026-09-25T12:00:00Z"
  }
 ]
