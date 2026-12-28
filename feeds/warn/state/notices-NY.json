@@ -606,49 +606,5 @@
   "posted": "2026-09-29",
   "seen": "2026-09-29T12:00:00Z",
   "why": "Economic"
- },
- {
-  "co": "One Moment Logistics Inc.",
-  "eff": "2026-07-17",
-  "id": "4a8b72e89b",
-  "kind": "closure",
-  "loc": "Frankfort",
-  "n": 52,
-  "posted": "2026-09-28",
-  "seen": "2026-09-28T12:00:00Z",
-  "why": "Contract Termination"
- },
- {
-  "co": "KJ Quality Logistics, LLC.",
-  "eff": "2026-11-26",
-  "id": "d181246084",
-  "kind": "closure",
-  "loc": "Rochester",
-  "n": 41,
-  "posted": "2026-09-28",
-  "seen": "2026-09-28T12:00:00Z",
-  "why": "Contract Termination"
- },
- {
-  "co": "Career Systems Development Corporation",
-  "eff": "2026-09-30",
-  "id": "6d6cf9ff9a",
-  "kind": "layoff",
-  "loc": "Brooklyn",
-  "n": 39,
-  "posted": "2026-09-28",
-  "seen": "2026-09-28T12:00:00Z",
-  "why": "Contract Loss"
- },
- {
-  "co": "Career Systems Development Corporation",
-  "eff": "2026-09-30",
-  "id": "04f688fe40",
-  "kind": "layoff",
-  "loc": "Bronx",
-  "n": 67,
-  "posted": "2026-09-28",
-  "seen": "2026-09-28T12:00:00Z",
-  "why": "Contract Loss"
  }
 ]
