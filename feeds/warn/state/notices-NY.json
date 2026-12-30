@@ -1,5 +1,27 @@
 [
  {
+  "co": "Hudson Valley Chicken LLC",
+  "eff": "2026-11-20",
+  "id": "cc07336ceb",
+  "kind": "layoff",
+  "loc": "Mongaup Valley",
+  "n": 1,
+  "posted": "2026-12-29",
+  "seen": "2026-12-30T06:47:03Z",
+  "why": "Fire"
+ },
+ {
+  "co": "HVFG LLC",
+  "eff": "2026-11-20",
+  "id": "a8eaa340d4",
+  "kind": "layoff",
+  "loc": "Mongaup Valley",
+  "n": 32,
+  "posted": "2026-12-29",
+  "seen": "2026-12-30T06:47:03Z",
+  "why": "Fire"
+ },
+ {
   "co": "Sodexo, SDH Services West, LLC",
   "eff": "2026-12-31",
   "id": "0e9e1d26d1",
@@ -584,16 +606,5 @@
   "posted": "2026-10-02",
   "seen": "2026-10-02T12:00:00Z",
   "why": "Economic"
- },
- {
-  "co": "Children's Home of Poughkeepsie",
-  "eff": "2026-12-28",
-  "id": "f1466bddc8",
-  "kind": "layoff",
-  "loc": "Poughkeepsie",
-  "n": 39,
-  "posted": "2026-09-30",
-  "seen": "2026-09-30T12:00:00Z",
-  "why": "Funding Loss"
  }
 ]

@@ -1,5 +1,49 @@
 [
  {
+  "co": "Ellison Institute, LLC dba Ellison Medical Institute",
+  "eff": "2027-01-03",
+  "id": "49346dd677",
+  "ind": "Professional Scientific and Technical Services",
+  "kind": "layoff",
+  "loc": "Los Angeles",
+  "n": 13,
+  "posted": "2026-12-23",
+  "seen": "2026-12-30T06:47:03Z"
+ },
+ {
+  "co": "Vanta, Inc.",
+  "eff": "2026-12-18",
+  "id": "60d0a0b8ab",
+  "ind": "Professional Scientific and Technical Services",
+  "kind": "layoff",
+  "loc": "San Francisco",
+  "n": 117,
+  "posted": "2026-12-22",
+  "seen": "2026-12-30T06:47:03Z"
+ },
+ {
+  "co": "Pacifica Hospital of the Valley dba Pacifica Hospital",
+  "eff": "2027-01-07",
+  "id": "ad2070a6b2",
+  "ind": "Healthcare and Social Assistance",
+  "kind": "closure",
+  "loc": "Sun Valley",
+  "n": 714,
+  "posted": "2026-12-22",
+  "seen": "2026-12-30T06:47:03Z"
+ },
+ {
+  "co": "Broadcom Inc.",
+  "eff": "2027-02-26",
+  "id": "5a8509fa77",
+  "ind": "Manufacturing",
+  "kind": "layoff",
+  "loc": "San Jose",
+  "n": 62,
+  "posted": "2026-12-22",
+  "seen": "2026-12-30T06:47:03Z"
+ },
+ {
   "co": "AbbVie Inc. - Teller Avenue",
   "eff": "2027-02-02",
   "id": "ff7e2188b8",
@@ -3741,27 +3785,5 @@
   "n": 85,
   "posted": "2026-10-01",
   "seen": "2026-10-06T21:47:09Z"
- },
- {
-  "co": "McKinley Paper and Packaging Company",
-  "eff": "2026-11-30",
-  "id": "e68c992948",
-  "ind": "Manufacturing",
-  "kind": "closure",
-  "loc": "Cerritos",
-  "n": 45,
-  "posted": "2026-09-30",
-  "seen": "2026-09-30T12:00:00Z"
- },
- {
-  "co": "DLVR (A Corp)",
-  "eff": "2026-12-04",
-  "id": "128f964c59",
-  "ind": "Transportation and Warehousing",
-  "kind": "closure",
-  "loc": "Culver City",
-  "n": 60,
-  "posted": "2026-09-30",
-  "seen": "2026-09-30T12:00:00Z"
  }
 ]
