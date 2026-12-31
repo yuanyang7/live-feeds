@@ -207,38 +207,5 @@
   "pm": true,
   "posted": "2026-10-05",
   "seen": "2026-10-05T18:47:06Z"
- },
- {
-  "co": "Sumitomo Mitsui Banking Corporation",
-  "eff": "10/1/26-10/13/26",
-  "id": "291a8ea593",
-  "kind": "",
-  "loc": "Jersey City",
-  "n": 76,
-  "pm": true,
-  "posted": "2026-10-01",
-  "seen": "2026-10-01T12:00:00Z"
- },
- {
-  "co": "Dr. Praeger's Sensible Foods LLC",
-  "eff": "2026-12-30",
-  "id": "1502f8427d",
-  "kind": "",
-  "loc": "Elmwood Park",
-  "n": 168,
-  "pm": true,
-  "posted": "2026-10-01",
-  "seen": "2026-10-01T12:00:00Z"
- },
- {
-  "co": "Acme Markets Inc.",
-  "eff": "2027-01-02",
-  "id": "ca3edc913a",
-  "kind": "",
-  "loc": "Hillsdale",
-  "n": 122,
-  "pm": true,
-  "posted": "2026-10-01",
-  "seen": "2026-10-01T12:00:00Z"
  }
 ]

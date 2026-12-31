@@ -1,5 +1,49 @@
 [
  {
+  "co": "Empire Merchants North LLC",
+  "eff": "2026-12-31",
+  "id": "7239845a44",
+  "kind": "closure",
+  "loc": "West Coxsackie",
+  "n": 246,
+  "posted": "2026-12-30",
+  "seen": "2026-12-31T06:47:12Z",
+  "why": "Contract Loss Economic"
+ },
+ {
+  "co": "Empire Merchants North LLC",
+  "eff": "2026-12-31",
+  "id": "e0cab26b0a",
+  "kind": "closure",
+  "loc": "Lyons",
+  "n": 109,
+  "posted": "2026-12-30",
+  "seen": "2026-12-31T06:47:12Z",
+  "why": "Contract Loss Economic"
+ },
+ {
+  "co": "Empire Merchants North LLC",
+  "eff": "2026-12-31",
+  "id": "8e23aa8cfc",
+  "kind": "closure",
+  "loc": "Cheektowaga",
+  "n": 65,
+  "posted": "2026-12-30",
+  "seen": "2026-12-31T06:47:12Z",
+  "why": "Contract Loss Economic"
+ },
+ {
+  "co": "Empire Merchants North LLC",
+  "eff": "2026-12-31",
+  "id": "5fd213149e",
+  "kind": "closure",
+  "loc": "North Syracuse",
+  "n": 63,
+  "posted": "2026-12-30",
+  "seen": "2026-12-31T06:47:12Z",
+  "why": "Contract Loss Economic"
+ },
+ {
   "co": "Hudson Valley Chicken LLC",
   "eff": "2026-11-20",
   "id": "cc07336ceb",
